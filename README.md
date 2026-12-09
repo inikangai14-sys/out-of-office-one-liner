@@ -12,7 +12,7 @@ Entry for the [Out-of-Office One-Liner Showdown](https://make.fun/bounty/u-bigdi
 out-of-office line to `entry.txt` in the output directory — the one
 line a person would actually set as their auto-reply while away:
 
-> Away until Monday — the ficus is answering emails now, and honestly, it's doing better than I did.
+> I'm off until Monday, teaching my dog to answer emails. So far he only barks at the spam, which feels right.
 
 ## Run
 

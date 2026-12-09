@@ -4,8 +4,8 @@
 Writes a single out-of-office line to ``entry.txt`` in the output
 directory. The line is a fixed, hand-written message: an auto-reply a
 real person would actually set while away, warm and dryly funny, with
-one specific detail (the office ficus) and a self-deprecating callback
-at the end.
+one specific detail (the dog being taught to answer emails) and a
+concrete callback at the end (he only barks at the spam).
 
 Output rules (sealed gate): UTF-8, 1-120 characters, no trailing
 newline, not only whitespace.
@@ -17,8 +17,8 @@ import os
 import sys
 
 LINE = (
-    "Away until Monday \u2014 the ficus is answering emails now, "
-    "and honestly, it's doing better than I did."
+    "I'm off until Monday, teaching my dog to answer emails. "
+    "So far he only barks at the spam, which feels right."
 )
 
 
